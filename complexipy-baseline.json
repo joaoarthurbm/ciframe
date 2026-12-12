@@ -1,0 +1,238 @@
+[
+  {
+    "complexity": 0,
+    "file_name": "main.py",
+    "function_name": "add_header",
+    "line_complexities": [],
+    "line_end": 277,
+    "line_start": 274,
+    "path": "main.py",
+    "refactor_plans": []
+  },
+  {
+    "complexity": 0,
+    "file_name": "main.py",
+    "function_name": "get_acordes",
+    "line_complexities": [],
+    "line_end": 164,
+    "line_start": 162,
+    "path": "main.py",
+    "refactor_plans": []
+  },
+  {
+    "complexity": 0,
+    "file_name": "main.py",
+    "function_name": "get_generos",
+    "line_complexities": [],
+    "line_end": 160,
+    "line_start": 158,
+    "path": "main.py",
+    "refactor_plans": []
+  },
+  {
+    "complexity": 0,
+    "file_name": "main.py",
+    "function_name": "get_musica",
+    "line_complexities": [],
+    "line_end": 168,
+    "line_start": 166,
+    "path": "main.py",
+    "refactor_plans": []
+  },
+  {
+    "complexity": 0,
+    "file_name": "main.py",
+    "function_name": "get_musicas",
+    "line_complexities": [],
+    "line_end": 156,
+    "line_start": 154,
+    "path": "main.py",
+    "refactor_plans": []
+  },
+  {
+    "complexity": 0,
+    "file_name": "main.py",
+    "function_name": "get_pagina",
+    "line_complexities": [],
+    "line_end": 228,
+    "line_start": 226,
+    "path": "main.py",
+    "refactor_plans": []
+  },
+  {
+    "complexity": 0,
+    "file_name": "main.py",
+    "function_name": "index",
+    "line_complexities": [],
+    "line_end": 103,
+    "line_start": 101,
+    "path": "main.py",
+    "refactor_plans": []
+  },
+  {
+    "complexity": 0,
+    "file_name": "main.py",
+    "function_name": "remover_combinantes",
+    "line_complexities": [],
+    "line_end": 147,
+    "line_start": 145,
+    "path": "main.py",
+    "refactor_plans": []
+  },
+  {
+    "complexity": 0,
+    "file_name": "main.py",
+    "function_name": "static_proxy",
+    "line_complexities": [],
+    "line_end": 112,
+    "line_start": 109,
+    "path": "main.py",
+    "refactor_plans": []
+  },
+  {
+    "complexity": 3,
+    "file_name": "main.py",
+    "function_name": "apply_filtro",
+    "line_complexities": [
+      {
+        "complexity": 1,
+        "line": 269
+      },
+      {
+        "complexity": 2,
+        "line": 270
+      }
+    ],
+    "line_end": 272,
+    "line_start": 266,
+    "path": "main.py",
+    "refactor_plans": []
+  },
+  {
+    "complexity": 3,
+    "file_name": "main.py",
+    "function_name": "get_similares_por_sequencia",
+    "line_complexities": [
+      {
+        "complexity": 1,
+        "line": 208
+      },
+      {
+        "complexity": 2,
+        "line": 209
+      }
+    ],
+    "line_end": 223,
+    "line_start": 203,
+    "path": "main.py",
+    "refactor_plans": []
+  },
+  {
+    "complexity": 4,
+    "file_name": "main.py",
+    "function_name": "busca",
+    "line_complexities": [
+      {
+        "complexity": 1,
+        "line": 122
+      },
+      {
+        "complexity": 1,
+        "line": 128
+      },
+      {
+        "complexity": 2,
+        "line": 131
+      }
+    ],
+    "line_end": 142,
+    "line_start": 114,
+    "path": "main.py",
+    "refactor_plans": []
+  },
+  {
+    "complexity": 6,
+    "file_name": "main.py",
+    "function_name": "get_similares",
+    "line_complexities": [
+      {
+        "complexity": 1,
+        "line": 236
+      },
+      {
+        "complexity": 2,
+        "line": 238
+      },
+      {
+        "complexity": 3,
+        "line": 245
+      }
+    ],
+    "line_end": 263,
+    "line_start": 230,
+    "path": "main.py",
+    "refactor_plans": []
+  },
+  {
+    "complexity": 7,
+    "file_name": "main.py",
+    "function_name": "get_similares",
+    "line_complexities": [
+      {
+        "complexity": 1,
+        "line": 181
+      },
+      {
+        "complexity": 1,
+        "line": 185
+      },
+      {
+        "complexity": 1,
+        "line": 187
+      },
+      {
+        "complexity": 1,
+        "line": 190
+      },
+      {
+        "complexity": 2,
+        "line": 194
+      },
+      {
+        "complexity": 1,
+        "line": 199
+      }
+    ],
+    "line_end": 201,
+    "line_start": 170,
+    "path": "main.py",
+    "refactor_plans": []
+  },
+  {
+    "complexity": 7,
+    "file_name": "main.py",
+    "function_name": "limpa_cifra",
+    "line_complexities": [
+      {
+        "complexity": 1,
+        "line": 13
+      },
+      {
+        "complexity": 2,
+        "line": 14
+      },
+      {
+        "complexity": 3,
+        "line": 16
+      },
+      {
+        "complexity": 1,
+        "line": 20
+      }
+    ],
+    "line_end": 23,
+    "line_start": 11,
+    "path": "main.py",
+    "refactor_plans": []
+  }
+]

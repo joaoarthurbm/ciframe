@@ -11,15 +11,15 @@ app = Flask(__name__)
 def limpa_cifra(raw_cifra):
     cifra = []
     for m in raw_cifra:
-        if m.strip() != '':
-            # filtra tablaturas
-            if '|' in m:
-                acorde = m.split('|')[0].split()[0]
-                cifra.append(acorde)
-            # lida com acordes separados por espaço
-            else:
-                tokens = [token for token in m.split()]
-                cifra += tokens
+        if not m.strip():
+            continue
+        # filtra tablaturas
+        if '|' in m:
+            acorde = m.split('|')[0].split()[0]
+            cifra.append(acorde)
+            continue
+        # lida com acordes separados por espaço
+        cifra.extend(m.split())
     return cifra
 
 # colunas do csv
